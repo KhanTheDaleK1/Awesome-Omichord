@@ -84,17 +84,18 @@ Originally marketed alongside karaoke machines, the Omnichord was adopted by "ou
 *Information-oriented technical specs, genealogy, and archives.*
 
 ### Suzuki OM-Series Quick Reference
-| Model | Year | Synthesis Type | Polarity | Key Feature |
-| :--- | :--- | :--- | :--- | :--- |
-| **PC-27** | 1981 | Hybrid Analog | **Center-Negative** | Pre-Omnichord Prototype |
-| **OM-27** | 1981 | Hybrid Analog | **Center-Negative** | First Strumplate |
-| **OM-36** | 1984 | Digital/Analog | **Center-Negative** | 84 Chord Support |
-| **OM-84** | 1984 | Digital/Analog | **Center-Negative** | Chord Computer / Multi-Voice |
-| **OM-100** | 1989 | PCM Wave | **Center-Negative** | Transition to Samples |
-| **OM-200M** | 1989 | PCM Wave | **Center-Negative** | Native MIDI Implementation |
-| **OM-300** | 1996 | PCM Wave | **Center-Negative** | 100 Voices / Pro MIDI |
-| **QChord** | 1999 | PCM Wave | **Center-Negative** | QCard expansion Slot |
-| **OM-108** | 2024 | PCM/Analog Modeling | **Center-Negative** | Modern MIDI / High Fidelity |
+
+| Model      | Year | Synthesis Type        | Polarity         | Key Feature                           |
+| :--------- | :--- | :-------------------- | :--------------- | :------------------------------------ |
+| **PC-27**  | 1981 | Hybrid Analog         | **Center-Negative** | Pre-Omnichord Prototype             |
+| **OM-27**  | 1981 | Hybrid Analog         | **Center-Negative** | First Strumplate                    |
+| **OM-36**  | 1984 | Digital/Analog        | **Center-Negative** | 84 Chord Support                    |
+| **OM-84**  | 1984 | Digital/Analog        | **Center-Negative** | Chord Computer / Multi-Voice        |
+| **OM-100** | 1989 | PCM Wave              | **Center-Negative** | Transition to Samples               |
+| **OM-200M**| 1989 | PCM Wave              | **Center-Negative** | Native MIDI Implementation          |
+| **OM-300** | 1996 | PCM Wave              | **Center-Negative** | 100 Voices / Pro MIDI               |
+| **QChord** | 1999 | PCM Wave              | **Center-Negative** | QCard expansion Slot                |
+| **OM-108** | 2024 | PCM/Analog Modeling   | **Center-Negative** | Modern MIDI / High Fidelity         |
 
 ---
 
@@ -106,16 +107,17 @@ Originally marketed alongside karaoke machines, the Omnichord was adopted by "ou
 - **Notable Fact:** The "zero-generation" Omnichord; marketed as an electronic autoharp. The Portachord was the export version.
 
 #### Technical Specifications
-| Feature | Details |
-| :--- | :--- |
-| **Synthesis** | Analog Subtractive |
-| **Chord Buttons** | 27 chords (Major, Minor, 7th) for 9 keys |
-| **Strumplate** | Horizontal SonicStrings, 4 Octaves |
-| **Rhythms** | None (Drone and Strumming only) |
-| **Controls** | Chord Volume, SonicStrings Volume (with Power Switch), Master Tuning |
-| **Special** | Instant Off touch pad |
-| **Power** | 12V DC (Center-Negative) or 8 x AA batteries |
-| **Auxiliary Jacks** | 1/4" Mono Output, DC Inlet |
+
+| Feature            | Details                                                              |
+| :----------------- | :------------------------------------------------------------------- |
+| **Synthesis**      | Analog Subtractive                                                   |
+| **Chord Buttons**  | 27 chords (Major, Minor, 7th) for 9 keys                             |
+| **Strumplate**     | Horizontal SonicStrings, 4 Octaves                                   |
+| **Rhythms**        | None (Drone and Strumming only)                                      |
+| **Controls**       | Chord Volume, SonicStrings Volume (with Power Switch), Master Tuning |
+| **Special**        | Instant Off touch pad                                                |
+| **Power**          | 12V DC (Center-Negative) or 8 x AA batteries                         |
+| **Auxiliary Jacks**| 1/4" Mono Output, DC Inlet                                           |
 
 - [User Guide (Local PDF)](./docs/manuals/suzuki/tronichord-pc-27/owners-guide.pdf) ![status-legacy](https://img.shields.io/badge/status-legacy-yellow) - Local PDF owner's guide for the Suzuki PC-27. #DirectPDF #Reference
 - [Schematic (Requested)](https://github.com/KhanTheDaleK1/Awesome-Omichord/issues) ![status-critical](https://img.shields.io/badge/status-critical-red) - [Document sought; link currently unavailable] - Technical schematic for the Suzuki Tronichord PC-27. #SoughtDocument #Reference
@@ -131,18 +133,18 @@ Originally marketed alongside karaoke machines, the Omnichord was adopted by "ou
 - **Notable Fact:** The first true Omnichord; Suzuki produced 40,000 units in the first year alone.
 
 #### Technical Specifications (OM-27)
-| Feature | Details |
-| :--- | :--- |
-| **SonicStrings Strumplate** | Harp Sound, 4 Octaves |
-| **Chord Buttons** | 27 chords (Major, Minor, 7th) for 9 keys |
-| **Rhythms** | 6: Rock, Waltz, Slow Rock, Latin, Fox Trot, Swing |
-| **Controls** | Master Volume, Harp Volume, Harp Sustain, Chord Volume, Rhythm Tempo, Rhythm Volume, Tuning |
-| **Switch Buttons** | Power (with Pilot Lamp), 6 Rhythm switches, Syncro Start, Auto Bass/Manual Chord, Memory switch |
-| **Auxiliary Jacks** | AC Adapter jack, Output jack |
-| **Speaker** | Built-in 9.2cm speaker |
-| **Body Colour** | Brown, Ivory, Red |
-| **Power** | 12V DC (Center-Negative) |
-| **Dimensions** | 520 x 280 x 50 mm |
+| Feature                    | Details                                                                                                   |
+| :------------------------- | :-------------------------------------------------------------------------------------------------------- |
+| **SonicStrings Strumplate** | Harp Sound, 4 Octaves                                                                                     |
+| **Chord Buttons**          | 27 chords (Major, Minor, 7th) for 9 keys                                                                  |
+| **Rhythms**                | 6: Rock, Waltz, Slow Rock, Latin, Fox Trot, Swing                                                         |
+| **Controls**               | Master Volume, Harp Volume, Harp Sustain, Chord Volume, Rhythm Tempo, Rhythm Volume, Tuning               |
+| **Switch Buttons**         | Power (with Pilot Lamp), 6 Rhythm switches, Syncro Start, Auto Bass/Manual Chord, Memory switch           |
+| **Auxiliary Jacks**        | AC Adapter jack, Output jack                                                                              |
+| **Speaker**                | Built-in 9.2cm speaker                                                                                    |
+| **Body Colour**            | Brown, Ivory, Red                                                                                         |
+| **Power**                  | 12V DC (Center-Negative)                                                                                  |
+| **Dimensions**             | 520 x 280 x 50 mm                                                                                         |
 
 #### Compatible Accessories
 - **OCA Mains Adapter:** Official power supply (12V DC, Center-Negative).
@@ -246,24 +248,26 @@ Originally marketed alongside karaoke machines, the Omnichord was adopted by "ou
 - **Notable Fact:** The OM-200M was the first model to feature native MIDI Out, enabling control of external synths.
 
 #### Technical Specifications (OM-100)
-| Feature | Details |
-| :--- | :--- |
-| **SonicStrings Strumplate** | 10 digital voices (Guitar, Banjo, Piano, etc.), 4 Octaves |
-| **Chord Buttons** | 36 chords (Major, Minor, 7th) |
-| **Rhythms** | 10: Rock 1/2, Disco, Blues, March, Country, Latin, Bossanova, Waltz, Swing |
-| **Controls** | Master volume, Voice volume, Sustain, Rhythm volume & tempo, Chord volume |
-| **Special** | Vibrato switch, Chord Hold button |
-| **Power** | 12V DC (Center-Negative) |
+
+| Feature                    | Details                                                                                |
+| :------------------------- | :------------------------------------------------------------------------------------- |
+| **SonicStrings Strumplate** | 10 digital voices (Guitar, Banjo, Piano, etc.), 4 Octaves                              |
+| **Chord Buttons**          | 36 chords (Major, Minor, 7th)                                                          |
+| **Rhythms**                | 10: Rock 1/2, Disco, Blues, March, Country, Latin, Bossanova, Waltz, Swing            |
+| **Controls**               | Master volume, Voice volume, Sustain, Rhythm volume & tempo, Chord volume              |
+| **Special**                | Vibrato switch, Chord Hold button                                                      |
+| **Power**                  | 12V DC (Center-Negative)                                                               |
 
 #### Technical Specifications (OM-200M)
-| Feature | Details |
-| :--- | :--- |
-| **SonicStrings Strumplate** | 10 digital voices, 4 Octaves |
-| **Chord Buttons** | 84 chords (combinations) |
-| **Keyboard** | 19-note melody keyboard |
-| **Connectivity** | MIDI Out (Channels 1, 2, 3, 5) |
-| **Chord Computer** | Record/Playback functionality |
-| **Rhythms** | 10 Styles + Drum Fill |
+
+| Feature                    | Details                                                   |
+| :------------------------- | :-------------------------------------------------------- |
+| **SonicStrings Strumplate** | 10 digital voices, 4 Octaves                              |
+| **Chord Buttons**          | 84 chords (combinations)                                  |
+| **Keyboard**               | 19-note melody keyboard                                   |
+| **Connectivity**           | MIDI Out (Channels 1, 2, 3, 5)                            |
+| **Chord Computer**         | Record/Playback functionality                             |
+| **Rhythms**                | 10 Styles + Drum Fill                                     |
 
 #### Compatible Accessories
 - **OCA-7 A.C. Adapter:** Official power supply (12V DC, Center-Negative).
