@@ -8,7 +8,9 @@ on:
 
 jobs:
   super-lint:
-    # Super-Linter requires Docker; keep on GitHub-hosted runner (self-hosted runner lacks docker)
+    # Super-Linter requires Docker; keep on GitHub-hosted runner (self-hosted runner lacks docker).
+    # NOTE: GitHub-hosted jobs currently fail to start ("account locked due to a billing issue")
+    # until billing is resolved or a docker-capable self-hosted runner is registered.
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v6
