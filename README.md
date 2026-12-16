@@ -4,6 +4,22 @@
 ![Stability: Stable](https://img.shields.io/badge/stability-stable-green.svg)
 ![AI-Ready: Optimized](https://img.shields.io/badge/AI--Ready-Optimized-blue.svg)
 
+## Contents
+- [History of Chord Instruments](#history-of-chord-instruments)
+- [Tutorials](#tutorials)
+- [How-To Guides](#how-to-guides)
+- [Reference](#reference)
+- [Power & Polarity Safety](#power--polarity-safety)
+- [Iconic Chord Keyboards & Pocket Stations](#iconic-chord-keyboards--pocket-stations)
+- [Omnichord-Inspired Projects](#omnichord-inspired-projects)
+- [License](#license)
+
+---
+
+## License
+
+[![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](http://creativecommons.org/publicdomain/zero/1.0/)
+
 ---
 
 <details>
