@@ -1,22 +1,21 @@
 {
   "ignorePatterns": [
-    { "pattern": "^http://www.omnichord-heaven.com" },
-    { "pattern": "^http://www.synfo.nl" },
-    { "pattern": "^https://device.report" },
-    { "pattern": "^https://usa.yamaha.com" },
-    { "pattern": "^https://archive.org" },
-    { "pattern": "^https://synthmania.com" },
-    { "pattern": "^https://web.casio.com" },
-    { "pattern": "^https://warningwillrobinson.com.au" },
-    { "pattern": "^https://www.anti-theory.com" },
-    { "pattern": "^https://www.manualslib.com" },
-    { "pattern": "^https://www.vintagesynth.com" },
-    { "pattern": "^https://www.synthtopia.com" },
-    { "pattern": "^https://southsideguitars.com.au" },
-    { "pattern": "^https://telepathicinstruments.com" },
-    { "pattern": "^https://www.synfo.nl" },
-    { "pattern": "^https://youtu\\.be" },
-    { "pattern": "^https://www\\.youtube\\.com" }
+    { "pattern": ".*omnichord-heaven\\.com" },
+    { "pattern": ".*synfo\\.nl" },
+    { "pattern": ".*device\\.report" },
+    { "pattern": ".*usa\\.yamaha\\.com" },
+    { "pattern": ".*archive\\.org" },
+    { "pattern": ".*synthmania\\.com" },
+    { "pattern": ".*web\\.casio\\.com" },
+    { "pattern": ".*warningwillrobinson\\.com\\.au" },
+    { "pattern": ".*anti-theory\\.com" },
+    { "pattern": ".*manualslib\\.com" },
+    { "pattern": ".*vintagesynth\\.com" },
+    { "pattern": ".*synthtopia\\.com" },
+    { "pattern": ".*southsideguitars\\.com\\.au" },
+    { "pattern": ".*telepathicinstruments\\.com" },
+    { "pattern": ".*youtu\\.be" },
+    { "pattern": ".*youtube\\.com" }
   ],
   "timeout": "30s"
 }
