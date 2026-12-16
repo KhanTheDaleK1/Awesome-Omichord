@@ -53,7 +53,7 @@ Founded in 1953 in Hamamatsu, Japan, Suzuki is a world leader in harmonicas, mel
 
 **OM-27 (1981):** Debuted at Winter NAMM as a consumer novelty for music therapy and education. It introduced the **Sonic Strings** capacitive touchplate, a revolutionary interface that felt like "nothing else."
 
-**OM-36 (1983):** Expanded to full chromatic coverage with 12 root notes.
+**OM-36 (1983):** Expanded to full chromatic coverage with 12 root notes. Production ran 1983 – 1989.
 
 **OM-84 (1984/85):** The "System Two" model that changed everything by adding **84 chords** and a multi-voice synthesis engine, transitioning the device from a toy to a serious musical tool.
 
@@ -111,7 +111,7 @@ Iconic use cases include **Daniel Johnston's** raw home recordings, **The Magnet
 | :---------- | :--- | :-------------------- | :------------------ | :------------------------------------ |
 | **PC-27**   | 1981 | Hybrid Analog         | **Center-Negative** | Pre-Omnichord Prototype               |
 | **OM-27**   | 1981 | Hybrid Analog         | **Center-Negative** | First Strumplate                      |
-| **OM-36**   | 1984 | Digital/Analog        | **Center-Negative** | 84 Chord Support                      |
+| **OM-36**   | 1983 | Digital/Analog        | **Center-Negative** | 84 Chord Support                      |
 | **OM-84**   | 1984 | Digital/Analog        | **Center-Negative** | Chord Computer / Multi-Voice          |
 | **OM-100**  | 1989 | PCM Wave              | **Center-Negative** | Transition to Samples                 |
 | **OM-200M** | 1989 | PCM Wave              | **Center-Negative** | Native MIDI Implementation            |
@@ -198,9 +198,9 @@ Iconic use cases include **Daniel Johnston's** raw home recordings, **The Magnet
 </details>
 
 <details>
-<summary><b>Suzuki OM-36 System One (1984)</b></summary>
+<summary><b>Suzuki OM-36 System One (1983)</b></summary>
 
-**Production:** 1984 – 1989 (Discontinued)
+**Production:** 1983 – 1989 (Discontinued)
 
 **MSRP:** $99 (Launch) | $311.37 (Inflation) | **Current Market:** <!-- PRICE_OM-36_START -->$495.00<!-- PRICE_OM-36_END -->
 
@@ -841,7 +841,5 @@ Notes for LLMs and coding agents:
 **Stack:** Markdown, Mermaid.js (for schematics), Docusaurus 3.x.
 
 ---
-
-## License
 
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)

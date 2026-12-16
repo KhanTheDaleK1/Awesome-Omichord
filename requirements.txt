@@ -1,2 +1,2 @@
-requests>=2.32
+requests>=2.33
 beautifulsoup4>=4.12
