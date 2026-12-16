@@ -1,0 +1,7 @@
+{
+  "ignorePatterns": [
+    { "pattern": "^http://www.omnichord-heaven.com" },
+    { "pattern": "^http://www.synfo.nl" }
+  ],
+  "timeout": "30s"
+}

@@ -478,7 +478,7 @@
             <div class="resource-card" style="background: white; border: 1px solid var(--om-beige);">
                 <table style="margin: 0;">
                     <tr><td><strong>Synthesis</strong></td><td>Analog (Omni 1/2) + PCM Digital</td></tr>
-                    <tr><td><strong>Chords</strong></td><td>**108 chords** (Adds Sus4 and Add9)</td></tr>
+                    <tr><td><strong>Chords</strong></td><td>108 chords (Adds Sus4 and Add9)</td></tr>
                     <tr><td><strong>Connectivity</strong></td><td>MIDI OUT, 1/8" Stereo Headphone</td></tr>
                     <tr><td><strong>Special</strong></td><td>Tactile rotary knobs, OM-84 drum emulation mode</td></tr>
                 </table>
@@ -562,10 +562,19 @@
                         topicDiv.style.justifyContent = 'space-between';
                         topicDiv.style.alignItems = 'center';
 
-                        topicDiv.innerHTML = `
-                            <a href="${item.link}" target="_blank" style="color: var(--om-lcd-text); text-decoration: none; flex: 1; margin-right: 10px;">> ${item.title}</a>
-                            <span style="opacity: 0.6; font-size: 0.8rem;">${date}</span>
-                        `;
+                        const link = document.createElement('a');
+                        link.href = item.link;
+                        link.target = '_blank';
+                        link.rel = 'noopener noreferrer';
+                        link.style.cssText = 'color: var(--om-lcd-text); text-decoration: none; flex: 1; margin-right: 10px;';
+                        link.textContent = '> ' + item.title;
+
+                        const dateSpan = document.createElement('span');
+                        dateSpan.style.cssText = 'opacity: 0.6; font-size: 0.8rem;';
+                        dateSpan.textContent = date;
+
+                        topicDiv.appendChild(link);
+                        topicDiv.appendChild(dateSpan);
                         container.appendChild(topicDiv);
                     });
                 } else {

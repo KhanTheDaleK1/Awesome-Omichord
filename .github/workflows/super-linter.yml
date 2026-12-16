@@ -8,7 +8,8 @@ on:
 
 jobs:
   super-lint:
-    runs-on: self-hosted
+    # Super-Linter requires Docker; keep on GitHub-hosted runner (self-hosted runner lacks docker)
+    runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v6
         with:

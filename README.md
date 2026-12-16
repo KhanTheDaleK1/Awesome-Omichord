@@ -4,12 +4,12 @@
 
 ## Contents
 
-- [History of Chord Instruments](#history-of-chord-instruments) - .
-- [📑 Reference (Information-Oriented)](#-reference-information-oriented) - .
-- [⚠️ Power & Polarity Safety (CRITICAL)](#️-power--polarity-safety-critical) - .
-- [🧠 Explanation (Understanding-Oriented)](#-explanation-understanding-oriented) - .
-- [🙏 Special Thanks](#-special-thanks) - .
-- [🤖 AI Context (agents.md)](#-ai-context-agentsmd) - .
+- [History of Chord Instruments](#history-of-chord-instruments)
+- [📑 Reference (Information-Oriented)](#-reference-information-oriented)
+- [⚠ Power & Polarity Safety (CRITICAL)](#-power--polarity-safety-critical)
+- [🧠 Explanation (Understanding-Oriented)](#-explanation-understanding-oriented)
+- [🙏 Special Thanks](#-special-thanks)
+- [🤖 AI Context (agents.md)](#-ai-context-agentsmd)
 
 ---
 
@@ -184,7 +184,7 @@ Iconic use cases include **Daniel Johnston's** raw home recordings, **The Magnet
 **OCM-3 Microphone:** Dedicated microphone for vocal/instrument capture.
 
 [User Guide (Local PDF)](./docs/manuals/suzuki/om-27/owners-guide.pdf) - Local PDF owner's guide for the Suzuki OM-27. #DirectPDF #Reference Status: stable.
-- [User Guide (Web)](http://www.omnichord-heaven.com/owners_guides.html) - Web archive owner's guide for the Suzuki OM-27. #WebArchive #Reference Status: stable.
+- [User Guide (Web)](https://www.omnichord-heaven.com/owners_guides.html) - Web archive owner's guide for the Suzuki OM-27. #WebArchive #Reference Status: stable.
 - [Schematic (Primary)](https://circuitbending.miraheze.org/wiki/File:OM27_Schematic.pdf) - Primary technical schematic for the OM-27 hardware. #DirectPDF #Reference Status: stable.
 [Chord Generator Schematic (Local PDF)](./docs/manuals/suzuki/om-27/OM-27%20chordgenerator_schematics.pdf) - Local technical datasheet and schematic for the AY-5-1317A chord generator IC used in the OM-27. #DirectPDF #Reference Status: stable.
 - [Schematic (Mirror)](https://www.scribd.com/document/720477103/Suzuki-Omnichord-OM-27-schematics) - Mirror host for the OM-27 technical schematic. #Scribd #Reference Status: stable.
@@ -553,7 +553,7 @@ Iconic use cases include **Daniel Johnston's** raw home recordings, **The Magnet
 
 ---
 
-## ⚠️ Power & Polarity Safety (CRITICAL)
+## ⚠ Power & Polarity Safety (CRITICAL)
 *Most vintage chord instruments use non-standard power polarities. Using the wrong adapter will cause permanent hardware failure.*
 
 > **Caution:** **POLARITY MISMATCH:** Most modern 9V/12V adapters (like guitar pedal supplies) are **Center-Negative**. However, many vintage Yamaha units are **Center-Positive**, while Suzuki and Casio units are **Center-Negative**. Always verify the symbol on the chassis before plugging in.
@@ -755,9 +755,9 @@ Quick-reference for the essential hardware that defined portable chord sequencin
 
 **MSRP:** $795 (Launch) | $2,608.35 (Inflation) | **Current Market:** <!-- PRICE_POLY800_START -->$355.00<!-- PRICE_POLY800_END -->
 
-**Notable Fact:** The first programmable poly-synth under $1,000 (Launch) | $3,280.94 (Inflation); features pegs for use with a guitar strap as a keytar.
+**Notable Fact:** The first programmable poly-synth under $1,000; features pegs for use with a guitar strap as a keytar.
 - [Historical Overview](https://en.wikipedia.org/wiki/Korg_Poly-800) - Wikipedia history of the Korg Poly-800's accessible polyphonic synthesis. #Wiki #Reference Status: stable.
-- [Service Manual](http://www.synfo.nl/servicemanuals/Korg/POLY-800_SERVICE_MANUAL.pdf) - Direct technical service manual for repairing the Korg Poly-800. #DirectPDF #Reference Status: stable.
+- [Service Manual](https://www.synfo.nl/servicemanuals/Korg/POLY-800_SERVICE_MANUAL.pdf) - Direct technical service manual for repairing the Korg Poly-800. #DirectPDF #Reference Status: stable.
 - [Modification (Moog Slayer)](https://www.synthtopia.com/content/2008/01/29/korg-poly-800-moog-slayer-mod/) - Technical guide for implementing the famous Moog-style filter mod. #HowTo #Reference Status: stable.
 
 #### **Korg Poly-800 II** (1986-1988)
@@ -776,7 +776,7 @@ Quick-reference for the essential hardware that defined portable chord sequencin
 
 **Notable Fact:** Famous for the "Hoover" sound (Preset 86) which became a foundational element of rave and techno.
 - [Historical Overview](https://www.vintagesynth.com/roland/ajuno1.php) - Community wiki providing context for the iconic Alpha Juno-1 synthesizer. #Wiki #Reference Status: stable.
-- [Service Manual](http://www.synfo.nl/servicemanuals/Roland/JU-1_SERVICE_NOTES.pdf) - Direct technical service notes for maintaining the Roland JU-1. #DirectPDF #Reference Status: stable.
+- [Service Manual](https://www.synfo.nl/servicemanuals/Roland/JU-1_SERVICE_NOTES.pdf) - Direct technical service notes for maintaining the Roland JU-1. #DirectPDF #Reference Status: stable.
 
 #### **Roland Alpha Juno-2** (1985-1988)
 **Production:** 1985 – 1988 (Discontinued)
@@ -785,7 +785,7 @@ Quick-reference for the essential hardware that defined portable chord sequencin
 
 **Notable Fact:** Adds a 61-note keyboard with velocity and aftertouch, plus a cartridge slot for additional patches.
 - [Historical Overview](https://www.vintagesynth.com/roland/ajuno2.php) - Community wiki providing context for the expanded Alpha Juno-2 synthesizer. #Wiki #Reference Status: stable.
-- [Service Manual](http://www.synfo.nl/servicemanuals/Roland/JU-2_SERVICE_NOTES.pdf) - Direct technical service notes for maintaining the Roland JU-2. #DirectPDF #Reference Status: stable.
+- [Service Manual](https://www.synfo.nl/servicemanuals/Roland/JU-2_SERVICE_NOTES.pdf) - Direct technical service notes for maintaining the Roland JU-2. #DirectPDF #Reference Status: stable.
 
 #### **Roland PMA-5** (1995-1999)
 **Production:** 1996 – 2001 (Discontinued)
@@ -824,7 +824,7 @@ Quick-reference for the essential hardware that defined portable chord sequencin
 - [Internet Archive (Archive.org)](https://archive.org/) - For preserving critical, out-of-print service manuals and technical documentation for legacy hardware. #WebArchive #Reference Status: stable.
 - [Vintage Synth Explorer](https://www.vintagesynth.com/) - For maintaining the premier historical database and specifications for classic synthesizers and samplers. #Wiki #Reference Status: stable.
 - [Erich Izdepski](https://erichizdepski.wordpress.com/) - For providing high-fidelity hardware deep-dives and technical repair logs that enable modern preservation. #TechnicalLog #Reference Status: stable.
-- [Synfo.nl](http://www.synfo.nl/) - For hosting essential technical service notes and schematics for Roland and Korg hardware. #Wiki #Reference Status: stable.
+- [Synfo.nl](https://www.synfo.nl/) - For hosting essential technical service notes and schematics for Roland and Korg hardware. #Wiki #Reference Status: stable.
 - [Synthmania](https://synthmania.com/) - For their high-quality technical overviews and audio references for certain models. #WebArchive #Reference Status: stable.
 - [Circuit Bending Wiki](https://circuitbending.miraheze.org/) - For detailed community-driven technical schematics and modification data. #Wiki #Reference Status: stable.
 - [Scribd](https://www.scribd.com/) - For serving as a critical mirror host for redundant technical documentation. #WebArchive #Reference Status: stable.
@@ -832,7 +832,7 @@ Quick-reference for the essential hardware that defined portable chord sequencin
 ---
 
 ## 🤖 AI Context (agents.md)
-*For LLMs and coding agents.*
+Notes for LLMs and coding agents:
 
 **Hardware Boundary:** All vintage Suzuki hardware (OM-27 to OM-300) is **CENTER-NEGATIVE**.
 
@@ -844,4 +844,4 @@ Quick-reference for the essential hardware that defined portable chord sequencin
 
 ## License
 
-[![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](http://creativecommons.org/publicdomain/zero/1.0/)
+[![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)

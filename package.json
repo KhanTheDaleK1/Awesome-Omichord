@@ -3,7 +3,8 @@
   "version": "1.0.0",
   "description": "A curated collection of resources for the world's most dreamy chord instrument.",
   "scripts": {
-    "lint": "awesome-lint"
+    "lint": "awesome-lint",
+    "link-check": "npx markdown-link-check README.md -c .markdownlinkcheck.json"
   },
   "devDependencies": {
     "awesome-lint": "^0.3.0"

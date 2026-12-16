@@ -66,6 +66,10 @@ INSTRUMENTS = {
         "reverb": "Casio PT-30",
         "ebay": "Casio PT-30 keyboard"
     },
+    "PT50": {
+        "reverb": "Casio PT-50",
+        "ebay": "Casio PT-50 keyboard"
+    },
     "SK1": {
         "reverb": "Casio SK-1",
         "ebay": "Casio SK-1 sampler"
