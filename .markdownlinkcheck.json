@@ -14,7 +14,9 @@
     { "pattern": "^https://www.synthtopia.com" },
     { "pattern": "^https://southsideguitars.com.au" },
     { "pattern": "^https://telepathicinstruments.com" },
-    { "pattern": "^https://www.synfo.nl" }
+    { "pattern": "^https://www.synfo.nl" },
+    { "pattern": "^https://youtu\\.be" },
+    { "pattern": "^https://www\\.youtube\\.com" }
   ],
   "timeout": "30s"
 }
