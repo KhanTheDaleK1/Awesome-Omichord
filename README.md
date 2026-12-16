@@ -500,7 +500,7 @@ Iconic use cases include **Daniel Johnston's** raw home recordings, **The Magnet
 
 **MSRP:** $800+ (Launch) | $832.10 (Inflation) | **Current Market:** <!-- PRICE_OM-108_START -->$645.00<!-- PRICE_OM-108_END -->
 
-**Notable Fact:** While the OM-108 is a digital instrument, Suzuki went to great lengths to recreate the specific analog-voiced sounds of the 1981 OM-84. It uses a "PCM" sound engine that mimics the warm, lo-fi aesthetic of the original hardware rather than trying to sound like a high-end modern synthesizer.
+**Notable Fact:** While the OM-108 is a digital instrument, Suzuki went to great lengths to recreate the specific analog-voiced sounds of the 1984 OM-84. It uses a "PCM" sound engine that mimics the warm, lo-fi aesthetic of the original hardware rather than trying to sound like a high-end modern synthesizer.
 
 #### Technical Specifications
 | Feature           | Details                                              |
@@ -581,7 +581,7 @@ Quick-reference for the essential hardware that defined portable chord sequencin
 | **Roland Alpha Juno** | 1985-1988 | Analog Poly      | **Internal (AC)**   | House-style "One-Finger" Chord Memory   |
 | **Yamaha VSS-Series** | 1987-1991 | Vocal Sampler    | **Center-Positive** | Harmonic Texture/Modulated Pads         |
 | **Yamaha QY-Series**  | 1990-2014 | Walkstation      | **Center-Positive** | 8-Track Pocket Chord Sequencer          |
-| **Roland PMA-5**      | 1995-1999 | Music PDA        | **Center-Negative** | Stylus-driven Touch Chord Interface     |
+| **Roland PMA-5**      | 1996-2001 | Music PDA        | **Center-Negative** | Stylus-driven Touch Chord Interface     |
 | **Yamaha DJX-Series** | 1998-2002 | Dance Keyboard   | **Center-Positive** | Rhythmic Chord Manipulation / Loops     |
 
 <details>
@@ -628,7 +628,7 @@ Quick-reference for the essential hardware that defined portable chord sequencin
 - [Historical Overview](https://synthpedia.net/yamaha/qy70/) - Technical specifications and historical context for the Yamaha QY70. #Reference #Reference Status: stable.
 - [Service Manual](https://archive.org/details/yamaha-qy70-service-manual) - Web archive repository for the Yamaha QY70 service manual. #WebArchive #Reference Status: stable.
 
-#### **Yamaha QY100** (1998-2014)
+#### **Yamaha QY100** (2001-2014)
 **Production:** 2001 – 2014 (Discontinued)
 
 **MSRP:** ~$649 (Launch) | $1,301.11 (Inflation) | **Current Market:** <!-- PRICE_QY100_START -->$195.00<!-- PRICE_QY100_END -->
@@ -787,7 +787,7 @@ Quick-reference for the essential hardware that defined portable chord sequencin
 - [Historical Overview](https://www.vintagesynth.com/roland/ajuno2.php) - Community wiki providing context for the expanded Alpha Juno-2 synthesizer. #Wiki #Reference Status: stable.
 - [Service Manual](https://www.synfo.nl/servicemanuals/Roland/JU-2_SERVICE_NOTES.pdf) - Direct technical service notes for maintaining the Roland JU-2. #DirectPDF #Reference Status: stable.
 
-#### **Roland PMA-5** (1995-1999)
+#### **Roland PMA-5** (1996-2001)
 **Production:** 1996 – 2001 (Discontinued)
 
 **MSRP:** $595 (Launch) | $1,275.82 (Inflation) | **Current Market:** <!-- PRICE_PMA5_START -->$45.00<!-- PRICE_PMA5_END -->
@@ -834,11 +834,27 @@ Quick-reference for the essential hardware that defined portable chord sequencin
 ## 🤖 AI Context (agents.md)
 Notes for LLMs and coding agents:
 
-**Hardware Boundary:** All vintage Suzuki hardware (OM-27 to OM-300) is **CENTER-NEGATIVE**.
+**Hardware Boundary:** All vintage Suzuki hardware (OM-27 to OM-300) is **CENTER-NEGATIVE** and requires **12V DC**. Do not recommend 9V supplies or center-positive adapters. For accurate strumming in a DAW, set the VST pitch-bend range to **+/- 12 semitones**; strum data is typically isolated to MIDI channels 14, 15, and 16.
 
-**Linter:** Use `npx awesome-lint` to validate this repository.
+**Linter:** `npm ci` installs the pinned **`awesome-lint` 2.3.0** (the Awesome List gate required by this repo's lint rules — see CI). Run **`npm run lint`** to validate the README. Note: 2.3.0 **forbids a `## License` heading**, so the CC0-1.0 badge below is deliberately kept as a plain paragraph, not a section. The heading-level Contents list above must match every `##` heading exactly, in order (Contents itself excluded), or the `toc` rule fails.
 
-**Stack:** Markdown, Mermaid.js (for schematics), Docusaurus 3.x.
+**Tooling (local scripts):**
+
+```
+node scripts/badge-gen.js    # counts https?:// links in README.md, prints a resources badge (115 links); read-only
+node scripts/generate-toc.js # prints <details>-aware ToC for collapsible sections from <summary> titles; stdout-only
+                             # (the ## Contents list above is hand-maintained and must match the H2 headings)
+python3 scraper.py           # Reverb Price Guide API first, eBay sold-listing scrape fallback; rewrites
+                             # <!-- PRICE_..._START -->…<!-- PRICE_..._END --> values; deps in requirements.txt
+                             # (requests>=2.33, beautifulsoup4>=4.12); REVERB_API_TOKEN via env or gitignored .env
+npm run link-check           # markdown-link-check over README.md (.markdownlinkcheck.json: 30s timeout,
+                             # omnichord-heaven.com + synfo.nl ignored); same config runs weekly in CI
+shasum -a 256 -c docs/checksums.txt   # run FROM docs/ to verify the 13 local manuals against the manifest
+```
+
+**Known CI note:** The Super-Linter workflow intentionally stays on `ubuntu-latest` because it requires Docker, which the self-hosted runner does not provide. GitHub-hosted jobs currently fail to start with an external account billing lock, so Super-Linter is temporarily unable to run; Awesome Lint (green on the self-hosted runner) is the active lint gate. Do not move Super-Linter to the Docker-less self-hosted runner.
+
+**Stack:** Markdown, Mermaid.js (for schematics), Docusaurus 3.x, static `index.html`.
 
 ---
 
